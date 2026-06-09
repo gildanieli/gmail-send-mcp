@@ -1,11 +1,11 @@
 {
-  "name": "@dev-hitesh-gupta/gmail-mcp-server",
+  "name": "@gildanieli/gmail-send-mcp",
   "version": "1.0.0",
-  "description": "Gmail MCP Server — read, send, search and manage Gmail through Claude using Google's official API and OAuth 2.0. 19 tools for emails, drafts, labels, threads, and attachments.",
+  "description": "Minimal Gmail MCP server — send-only. Single gmail.send OAuth scope.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "gmail-mcp-server": "dist/index.js"
+    "gmail-send-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -43,14 +43,14 @@
     "llm-tools",
     "automation"
   ],
-  "author": "Hitesh Gupta <hiteshgupta3012@gmail.com>",
+  "author": "Gile Danieli",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dev-hitesh-gupta/gmail-mcp-server.git"
+    "url": "git+https://github.com/gildanieli/gmail-send-mcp.git"
   },
-  "homepage": "https://github.com/dev-hitesh-gupta/gmail-mcp-server#readme",
+  "homepage": "https://github.com/gildanieli/gmail-send-mcp#readme",
   "bugs": {
-    "url": "https://github.com/dev-hitesh-gupta/gmail-mcp-server/issues"
+    "url": "https://github.com/gildanieli/gmail-send-mcp/issues"
   }
 }
